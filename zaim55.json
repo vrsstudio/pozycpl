@@ -1,15 +1,15 @@
 [
  {
-    "image_url": "https://raw.githubusercontent.com/alexofyou/images/main/moneymmm.png",
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/AlfBank.png",
     "name": "MoneyMan",
     "rating": 5,
     "age": "18-70",
     "percent": "0%",
-    "sum_one": "до 85 000 ₽",
+    "sum_one": "до 5 000 000 ₽",
     "sum_min": "от 500 ₽",
     "days_info": "90–360 дней",
     "term_to": "360",
-    "url": "https://go.leadgid.ru/click/da61eaff-48f5-4203-a9b7-a9a55e13b328?p=adnetwork&aff_sub=trukarta",
+    "url": "https://alfabank.ru/get-money/credit/credit-cash/short/#form",
     "email": "info@moneyman.ru",
     "address": "Онлайн-сервис MoneyMan",
     "work_time": "24/7",
@@ -22,19 +22,17 @@
     "zafiveminut": true,
     "kruglosutochno": true
   },
-
-
 {
-    "image_url": "https://raw.githubusercontent.com/vipstatustoyou/images/refs/heads/main/ykky.png",
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/tbank.png",
     "name": "Logos Finance",
     "rating": 5,
     "age": "18-70",
     "percent": "0%",
-    "sum_one": "до 30 000 ₽",
+    "sum_one": "до 7 000 000 ₽",
     "sum_min": "от 500 ₽",
     "days_info": "90–360 дней",
     "term_to": "360",
-    "url": "https://pxl.leads.su/click/54abdf09748532d49533bb376ac2dfb6?aff_sub1=trukarta&erid=2W5zFJ1PVgm",
+    "url": "https://www.tbank.ru/loans/cash-loan/",
     "email": "support@logos.ru",
     "address": "Онлайн-сервис Logos Finance",
     "work_time": "24/7",
@@ -47,18 +45,17 @@
     "zafiveminut": true,
     "kruglosutochno": true
   },
-
 {
-    "image_url": "https://raw.githubusercontent.com/alexofyou/images/main/zzazm.png",
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/sovkobank.png",
     "name": "Займер",
     "rating": 5,
     "age": "18-70",
     "percent": "0,1%",
-    "sum_one": "до 30 000 ₽",
+    "sum_one": "до 3 000 000 ₽",
     "sum_min": "от 500 ₽",
     "days_info": "90–360 дней",
     "term_to": "360",
-    "url": "https://go.leadgid.ru/click/76c9646b-6574-4d42-a17c-41491a0c27bb?p=adnetwork&aff_sub=trukarta",
+    "url": "https://sovcombank.ru/credits/cash?utm_referrer=https%3A%2F%2Fsovcombank.ru%2Fcredits%2Fcash%3Fysclid%3Dmhub0jdtno262048809",
     "email": "info@bistrodengi.ru",
     "address": "Онлайн-сервис Займер",
     "work_time": "24/7",
@@ -71,133 +68,19 @@
     "zafiveminut": true,
     "kruglosutochno": true
   },
-
-
-
-
-
 {
-    "image_url": "https://raw.githubusercontent.com/alexofyou/images/main/zpp.png",
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/genbankruu.png",
     "name": "Займер",
     "rating": 5,
     "age": "18-70",
     "percent": "0%",
-    "sum_one": "до 120 000 ₽",
+    "sum_one": "до 4 000 000 ₽",
     "sum_min": "от 500 ₽",
     "days_info": "90–360 дней",
     "term_to": "360",
-    "url": "https://trkleads.ru/click/d2beed532f0210c4a2a434f721252d00?aff_sub1=trukarta",
+    "url": "https://raw.githubusercontent.com/vrsstudio/img/main/genbankruu.png",
     "email": "info@zaimer.ru",
     "address": "Онлайн-сервис Займер",
-    "work_time": "24/7",
-    "license": "ИК № 176 (НФКЦ) от 14.07.2016",
-    "scorost": "до 10 минут",
-    "dokuments": "паспорт РФ",
-    "sposob": "онлайн, на карту",
-    "nalichnie": false,
-    "nakartu": true,
-    "zafiveminut": true,
-    "kruglosutochno": true
-  },
-
-
-{
-    "image_url": "https://raw.githubusercontent.com/alexofyou/images/main/f55.jpeg",
-    "name": "Fin5",
-    "rating": 5,
-    "age": "18-70",
-    "percent": "0%",
-    "sum_one": "до 30 000 ₽",
-    "sum_min": "от 500 ₽",
-    "days_info": "90–360 дней",
-    "term_to": "360",
-    "url": "https://go.leadgid.ru/click/10aa87d8-41ac-43c7-86de-a65c4cb4d237?p=adnetwork&aff_sub=trukarta",
-    "email": "info@zaimer.ru",
-    "address": "Онлайн-сервис Займер",
-    "work_time": "24/7",
-    "license": "ИК № 176 (НФКЦ) от 14.07.2016",
-    "scorost": "до 10 минут",
-    "dokuments": "паспорт РФ",
-    "sposob": "онлайн, на карту",
-    "nalichnie": false,
-    "nakartu": true,
-    "zafiveminut": true,
-    "kruglosutochno": true
-  },
-
-
-
-
-
-
-
-
-{
-    "image_url": "https://raw.githubusercontent.com/alexofyou/images/main/bb.png",
-    "name": "Быстроденьги",
-    "rating": 5,
-    "age": "18-70",
-    "percent": "0,1%",
-    "sum_one": "до 50 000 ₽",
-    "sum_min": "от 500 ₽",
-    "days_info": "90–360 дней",
-    "term_to": "360",
-    "url": "https://go.leadgid.ru/click/806cdaf9-8e6b-494e-beca-2698c58158fe?p=adnetwork&aff_sub=trukarta",
-    "email": "info@bistrodengi.ru",
-    "address": "Онлайн-сервис Быстроденьги",
-    "work_time": "24/7",
-    "license": "ИК № 176 (НФКЦ) от 14.07.2016",
-    "scorost": "до 15 минут",
-    "dokuments": "паспорт РФ",
-    "sposob": "онлайн, на карту",
-    "nalichnie": false,
-    "nakartu": true,
-    "zafiveminut": true,
-    "kruglosutochno": true
-  },
-
-
-{
-    "image_url": "https://raw.githubusercontent.com/alexofyou/images/main/turbo.jpg",
-    "name": "Турбозайм",
-    "rating": 5,
-    "age": "18-70",
-    "percent": "0,1%",
-    "sum_one": "до 50 000 ₽",
-    "sum_min": "от 500 ₽",
-    "days_info": "90–360 дней",
-    "term_to": "360",
-    "url": "https://go.leadgid.ru/click/89c19133-0550-43c2-bdcd-bbaa53d06187?p=adnetwork&aff_sub=trukarta",
-    "email": "info@bistrodengi.ru",
-    "address": "Онлайн-сервис Турбозайм",
-    "work_time": "24/7",
-    "license": "ИК № 176 (НФКЦ) от 14.07.2016",
-    "scorost": "до 15 минут",
-    "dokuments": "паспорт РФ",
-    "sposob": "онлайн, на карту",
-    "nalichnie": false,
-    "nakartu": true,
-    "zafiveminut": true,
-    "kruglosutochno": true
-  },
-
-
-
-
-
-  {
-    "image_url": "https://raw.githubusercontent.com/alexofyou/images/main/ekapustas.png",
-    "name": "Екапуста",
-    "rating": 5,
-    "age": "18-70",
-    "percent": "0%",
-    "sum_one": "до 30 000 ₽",
-    "sum_min": "от 500 ₽",
-    "days_info": "90–360 дней",
-    "term_to": "360",
-    "url": "https://go.leadgid.ru/aff_c?aff_id=156988&offer_id=1658&p=adnetwork&aff_sub=trukarta",
-    "email": "info@ekapusta.ru",
-    "address": "Онлайн-сервис Екапуста",
     "work_time": "24/7",
     "license": "ИК № 176 (НФКЦ) от 14.07.2016",
     "scorost": "до 10 минут",
@@ -208,4 +91,5 @@
     "zafiveminut": true,
     "kruglosutochno": true
   }
+
 ]
