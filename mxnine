@@ -80,15 +80,6 @@
     "sum_one": "de 200 a 99 000 $",
     "url": "https://track-pdlp.com/h/1pde6891ae79729ad?subid=mx2"
   },
-  {
-    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/finmercadomx.png",
-    "name": "Dinero rápido cuando lo necesitas",
-    "rating": 5,
-    "age": "desde 18 años",
-    "sum_one": "de 1 500 a 35 000 $",
-    "odobrenie": "Alta",
-    "url": "https://track-pdlp.com/h/1qqq6891ae7e24104?subid=mx2"
-  },
 {
     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/fiestamx.png",
     "name": "¡Haz tu solicitud de préstamo ahora!",
@@ -99,15 +90,6 @@
     "url": "https://track-pdlp.com/h/1r306891ae80d592a?subid=mx2"
   },
   {
-    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/creditnicemx.png",
-    "name": "Resuelve hoy, paga después",
-    "rating": 5,
-    "age": "desde 18 años",
-    "sum_one": "de 1 000 a 51 000 $",
-    "odobrenie": "Alta",
-    "url": "https://track-pdlp.com/h/1qpt68860acb2cf74?subid=mx2"
-  },
-  {
     "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/amigoslonmxn.png",
     "name": "¡Tu próximo préstamo está a un clic!",
     "rating": 5,
@@ -115,6 +97,15 @@
     "odobrenie": "Baja",
     "sum_one": "de 1 000 a 90 000 mxn",
     "url": "https://track-pdlp.com/h/1qne6891ae7ca7b77?subid=mx2"
+  },
+ {
+    "image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/creditnicemx.png",
+    "name": "Resuelve hoy, paga después",
+    "rating": 5,
+    "age": "desde 18 años",
+    "sum_one": "de 1 000 a 51 000 $",
+    "odobrenie": "Alta",
+    "url": "https://track-pdlp.com/h/1qpt68860acb2cf74?subid=mx2"
   }
 
 ]
